@@ -47,12 +47,12 @@ Total: **12,552** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-03 | 4 | 12 | 1 | 0 | 0 | 21 |
-| last60d | 2026-10-04 | 5 | 22 | 1 | 0 | 0 | 36 |
-| 90d | 2026-09-04 | 7 | 31 | 1 | 0 | 0 | 50 |
-| last180d | 2026-06-06 | 22 | 58 | 1 | 49 | 0 | 126 |
-| 360d | 2025-12-08 | 24 | 59 | 1 | 53 | 0 | 169 |
-| last720d | 2024-12-13 | 24 | 59 | 1 | 53 | 0 | 209 |
+| 30d | 2026-11-04 | 2 | 12 | 1 | 0 | 0 | 21 |
+| last60d | 2026-10-05 | 5 | 21 | 1 | 0 | 0 | 36 |
+| 90d | 2026-09-05 | 7 | 30 | 1 | 0 | 0 | 50 |
+| last180d | 2026-06-07 | 21 | 58 | 1 | 49 | 0 | 126 |
+| 360d | 2025-12-09 | 24 | 59 | 1 | 53 | 0 | 169 |
+| last720d | 2024-12-14 | 24 | 59 | 1 | 53 | 0 | 209 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for patent lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261203.yml` · 2026-12-03T00:33:09Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:25:13Z._
