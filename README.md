@@ -37,7 +37,7 @@ Total: **12,552** lines of code across **55** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 570 · **Forks**: 24 · **Open issues**: 53 · **Contributors**: 9
+- **Stars**: 570 · **Forks**: 24 · **Open issues**: 53 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **12,552** lines of code across **55** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 8 | 1 | 0 | 0 | 14 |
-| last60d | 2026-10-10 | 5 | 21 | 1 | 0 | 0 | 34 |
-| 90d | 2026-09-10 | 5 | 27 | 1 | 0 | 0 | 46 |
-| last180d | 2026-06-12 | 20 | 53 | 1 | 23 | 0 | 116 |
-| 360d | 2025-12-14 | 24 | 59 | 1 | 53 | 0 | 169 |
-| last720d | 2024-12-19 | 24 | 59 | 1 | 53 | 0 | 209 |
+| 30d | 2026-11-10 | 2 | 8 | 1 | 0 | 0 | 14 |
+| last60d | 2026-10-11 | 4 | 21 | 1 | 0 | 0 | 34 |
+| 90d | 2026-09-11 | 5 | 27 | 1 | 0 | 0 | 46 |
+| last180d | 2026-06-13 | 20 | 53 | 1 | 23 | 0 | 116 |
+| 360d | 2025-12-15 | 24 | 59 | 1 | 53 | 0 | 169 |
+| last720d | 2024-12-20 | 24 | 59 | 1 | 53 | 0 | 209 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for patent lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:10:29Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:28:24Z._
