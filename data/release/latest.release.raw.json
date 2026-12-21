@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11525816,
       "digest": "sha256:12dfcdc5134a7c2d3d557b455fd04ca26ce3d4fa205424144228cc5656a26061",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-28T13:44:04Z",
       "updated_at": "2026-11-28T13:44:04Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-aarch64-unknown-linux-gnu.tar.xz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:6a3b9c44b01ca939454b5c1d5836a1abefedc12b573df5d595db60a3d34c7dd3",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-11-28T13:44:04Z",
       "updated_at": "2026-11-28T13:44:04Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13874004,
       "digest": "sha256:76e1cbb660c2e3078e05977b67df00f0d62faa5b3f3026e250bf249664087f87",
-      "download_count": 110,
+      "download_count": 116,
       "created_at": "2026-11-28T13:44:04Z",
       "updated_at": "2026-11-28T13:44:05Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11284160,
       "digest": "sha256:978db8aa8db4a7eb526de0b78d7d78d72146921acf24624045f33352f22a5e11",
-      "download_count": 38,
+      "download_count": 39,
       "created_at": "2026-11-28T13:44:05Z",
       "updated_at": "2026-11-28T13:44:05Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.15.0/patent-x86_64-unknown-linux-gnu.tar.xz"
