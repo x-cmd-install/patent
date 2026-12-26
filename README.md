@@ -14,14 +14,14 @@ x install patent
 
 ## Code insight
 
-Total: **12,552** lines of code across **55** files in the top 5 languages.
+Total: **12,660** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,385 | 609 | 1,495 | 44 |
+| Rust | 12,492 | 612 | 1,511 | 44 |
 | Nix | 85 | 1 | 16 | 1 |
-| Toml | 82 | 41 | 16 | 4 |
-| Markdown | 0 | 1,246 | 345 | 6 |
+| Toml | 83 | 41 | 16 | 4 |
+| Markdown | 0 | 1,284 | 367 | 7 |
 
 ## Source
 
@@ -32,7 +32,7 @@ Total: **12,552** lines of code across **55** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.15.0` (2026-11-28)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-25
 - **Assets in release**: 14
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **12,552** lines of code across **55** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 24 · **Merged PRs**: 63 · **Open PRs**: 1 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 214
+- **Releases**: 24 · **Merged PRs**: 63 · **Open PRs**: 1 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 215
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 9 | 1 | 0 | 0 | 18 |
-| last60d | 2026-10-26 | 4 | 17 | 1 | 0 | 0 | 33 |
-| 90d | 2026-09-26 | 5 | 26 | 1 | 0 | 0 | 42 |
-| last180d | 2026-06-28 | 18 | 51 | 1 | 5 | 0 | 109 |
-| 360d | 2025-12-30 | 24 | 63 | 1 | 53 | 0 | 173 |
-| last720d | 2025-01-04 | 24 | 63 | 1 | 53 | 0 | 214 |
+| 30d | 2026-11-26 | 2 | 9 | 1 | 0 | 0 | 19 |
+| last60d | 2026-10-27 | 4 | 17 | 1 | 0 | 0 | 34 |
+| 90d | 2026-09-27 | 5 | 26 | 1 | 0 | 0 | 43 |
+| last180d | 2026-06-29 | 18 | 51 | 1 | 5 | 0 | 110 |
+| 360d | 2025-12-31 | 24 | 63 | 1 | 53 | 0 | 174 |
+| last720d | 2025-01-05 | 24 | 63 | 1 | 53 | 0 | 215 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for patent lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:33Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:52:16Z._
