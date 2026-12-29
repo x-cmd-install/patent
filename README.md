@@ -21,7 +21,7 @@ Total: **12,697** lines of code across **56** files in the top 5 languages.
 | Rust | 12,528 | 615 | 1,516 | 44 |
 | Nix | 85 | 1 | 16 | 1 |
 | Toml | 84 | 41 | 16 | 4 |
-| Markdown | 0 | 1,310 | 379 | 7 |
+| Markdown | 0 | 1,315 | 381 | 7 |
 
 ## Source
 
@@ -32,27 +32,27 @@ Total: **12,697** lines of code across **56** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.16.0` (2026-12-26)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-28
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 572 · **Forks**: 24 · **Open issues**: 53 · **Contributors**: 8
+- **Stars**: 570 · **Forks**: 24 · **Open issues**: 53 · **Contributors**: 8
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 66 · **Open PRs**: 1 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 218
+- **Releases**: 25 · **Merged PRs**: 71 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 223
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 7 | 1 | 0 | 0 | 8 |
-| last60d | 2026-10-29 | 5 | 20 | 1 | 0 | 0 | 29 |
-| 90d | 2026-09-29 | 6 | 29 | 1 | 0 | 0 | 45 |
-| last180d | 2026-07-01 | 18 | 52 | 1 | 5 | 0 | 105 |
-| 360d | 2026-01-02 | 25 | 66 | 1 | 53 | 0 | 177 |
-| last720d | 2025-01-07 | 25 | 66 | 1 | 53 | 0 | 218 |
+| 30d | 2026-11-29 | 1 | 12 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 5 | 25 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-30 | 6 | 34 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-02 | 18 | 57 | 0 | 5 | 0 | 0 |
+| 360d | 2026-01-03 | 25 | 71 | 0 | 53 | 0 | 0 |
+| last720d | 2025-01-08 | 25 | 71 | 0 | 53 | 0 | 223 |
 
 ## Release assets
 
@@ -82,4 +82,4 @@ Install metadata for patent lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:38:00Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:15Z._
