@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9243448,
       "digest": "sha256:43c2253ce77960f8705574a4f339183e3607e4cc8a2ce245f01706cbd198b3b6",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-26T21:20:00Z",
       "updated_at": "2026-12-26T21:20:01Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:b0c55fd010d56238f0ff75deafe0152ee5c6def6341d5c80af8410bba1653c6c",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-26T21:20:00Z",
       "updated_at": "2026-12-26T21:20:01Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz.sha256"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 52841,
       "digest": "sha256:e89f7599fdda3cba8746d9ec5220c92dd6f2fb96153f7d05892649d63bd85f57",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-26T21:20:01Z",
       "updated_at": "2026-12-26T21:20:01Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-installer.sh"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13880371,
       "digest": "sha256:370a901acf3d088469f16bca5f5dcffbdd6d3574a62c90abf87f76b73fe1d1c1",
-      "download_count": 31,
+      "download_count": 48,
       "created_at": "2026-12-26T21:20:01Z",
       "updated_at": "2026-12-26T21:20:02Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-pc-windows-msvc.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 11288968,
       "digest": "sha256:c9e7ee2d877e53ca4430e89e0996fd4584bc18db2c480810195bc71577058b70",
-      "download_count": 6,
+      "download_count": 14,
       "created_at": "2026-12-26T21:20:02Z",
       "updated_at": "2026-12-26T21:20:03Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:816b91eed93e28c9f155e207289879af842e8bb1d09ab3c0e7e6176047a219b3",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-26T21:20:02Z",
       "updated_at": "2026-12-26T21:20:02Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 2095,
       "digest": "sha256:7c5b4ff646042938c144edd67c0ae1206cca2882eacb85dfe7f78f712a811cb1",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-26T21:20:02Z",
       "updated_at": "2026-12-26T21:20:03Z",
       "browser_download_url": "https://github.com/r14dd/patent/releases/download/v0.16.0/patent.rb"
