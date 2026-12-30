@@ -14,14 +14,15 @@ x install patent
 
 ## 代码洞察
 
-合计: **12,697** 行代码（覆盖前 5 种语言、共 **56** 个文件）。
+合计: **16,222** 行代码（覆盖前 5 种语言、共 **52** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 12,528 | 615 | 1,516 | 44 |
+| Rust | 12,677 | 619 | 1,526 | 44 |
+| Json | 3,240 | 0 | 0 | 2 |
+| Python | 135 | 1 | 20 | 1 |
 | Nix | 85 | 1 | 16 | 1 |
-| Toml | 84 | 41 | 16 | 4 |
-| Markdown | 0 | 1,315 | 381 | 7 |
+| Toml | 85 | 41 | 16 | 4 |
 
 ## 源代码
 
@@ -31,8 +32,8 @@ x install patent
 
 ## 发布
 
-- **最新版本**: `v0.16.0` (2026-12-26)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v0.17.0` (2026-12-29)
+- **最近提交**: 2026-12-29
 - **Release 含资产**: 14 个
 
 ## 流行度
@@ -41,37 +42,37 @@ x install patent
 
 ## 累计统计
 
-- **发布数**: 25 · **已合并 PR**: 71 · **开放 PR**: 0 · **已关闭 issue**: 53 · **开放 issue**: 0 · **提交数**: 223
+- **发布数**: 26 · **已合并 PR**: 71 · **开放 PR**: 0 · **已关闭 issue**: 53 · **开放 issue**: 0 · **提交数**: 230
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 12 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 5 | 25 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 6 | 34 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 18 | 57 | 0 | 5 | 0 | 0 |
-| 360d | 2026-01-03 | 25 | 71 | 0 | 53 | 0 | 0 |
-| last720d | 2025-01-08 | 25 | 71 | 0 | 53 | 0 | 223 |
+| 30d | 2026-11-30 | 2 | 12 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-31 | 6 | 25 | 0 | 0 | 0 | 41 |
+| 90d | 2026-10-01 | 7 | 34 | 0 | 0 | 0 | 57 |
+| last180d | 2026-07-03 | 18 | 57 | 0 | 5 | 0 | 117 |
+| 360d | 2026-01-04 | 26 | 71 | 0 | 53 | 0 | 189 |
+| last720d | 2025-01-09 | 26 | 71 | 0 | 53 | 0 | 230 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [dist-manifest.json](https://github.com/r14dd/patent/releases/download/v0.16.0/dist-manifest.json) | 23.9 KiB | `other` |
-| [patent-aarch64-apple-darwin.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz) | 8.8 MiB | `native/darwin/arm64` |
-| [patent-aarch64-apple-darwin.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/arm64` |
-| [patent-aarch64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-unknown-linux-gnu.tar.xz) | 11.0 MiB | `native/linux/arm64/glibc` |
-| [patent-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/arm64/glibc` |
-| [patent-installer.sh](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-installer.sh) | 51.6 KiB | `other` |
-| [patent-x86_64-pc-windows-msvc.zip](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-pc-windows-msvc.zip) | 13.2 MiB | `native/win/x64` |
-| [patent-x86_64-pc-windows-msvc.zip.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/x64` |
-| [patent-x86_64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz) | 10.8 MiB | `native/linux/x64/glibc` |
-| [patent-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz.sha256) | 106 B | `native/linux/x64/glibc` |
-| [patent.rb](https://github.com/r14dd/patent/releases/download/v0.16.0/patent.rb) | 2.0 KiB | `other` |
-| [sha256.sum](https://github.com/r14dd/patent/releases/download/v0.16.0/sha256.sum) | 493 B | `other` |
-| [source.tar.gz](https://github.com/r14dd/patent/releases/download/v0.16.0/source.tar.gz) | 1.7 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/r14dd/patent/releases/download/v0.17.0/dist-manifest.json) | 24.4 KiB | `other` |
+| [patent-aarch64-apple-darwin.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-apple-darwin.tar.xz) | 8.8 MiB | `native/darwin/arm64` |
+| [patent-aarch64-apple-darwin.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/arm64` |
+| [patent-aarch64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-unknown-linux-gnu.tar.xz) | 10.9 MiB | `native/linux/arm64/glibc` |
+| [patent-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/arm64/glibc` |
+| [patent-installer.sh](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-installer.sh) | 51.6 KiB | `other` |
+| [patent-x86_64-pc-windows-msvc.zip](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-pc-windows-msvc.zip) | 13.3 MiB | `native/win/x64` |
+| [patent-x86_64-pc-windows-msvc.zip.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/x64` |
+| [patent-x86_64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-unknown-linux-gnu.tar.xz) | 10.7 MiB | `native/linux/x64/glibc` |
+| [patent-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-unknown-linux-gnu.tar.xz.sha256) | 106 B | `native/linux/x64/glibc` |
+| [patent.rb](https://github.com/r14dd/patent/releases/download/v0.17.0/patent.rb) | 2.0 KiB | `other` |
+| [sha256.sum](https://github.com/r14dd/patent/releases/download/v0.17.0/sha256.sum) | 493 B | `other` |
+| [source.tar.gz](https://github.com/r14dd/patent/releases/download/v0.17.0/source.tar.gz) | 1.2 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## 改进这些数据
 
@@ -82,4 +83,4 @@ patent 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:17:15Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:31:45Z._

@@ -14,14 +14,15 @@ x install patent
 
 ## Code insight
 
-Total: **12,697** lines of code across **56** files in the top 5 languages.
+Total: **16,222** lines of code across **52** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 12,528 | 615 | 1,516 | 44 |
+| Rust | 12,677 | 619 | 1,526 | 44 |
+| Json | 3,240 | 0 | 0 | 2 |
+| Python | 135 | 1 | 20 | 1 |
 | Nix | 85 | 1 | 16 | 1 |
-| Toml | 84 | 41 | 16 | 4 |
-| Markdown | 0 | 1,315 | 381 | 7 |
+| Toml | 85 | 41 | 16 | 4 |
 
 ## Source
 
@@ -31,8 +32,8 @@ Total: **12,697** lines of code across **56** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.16.0` (2026-12-26)
-- **Last commit**: 2026-12-28
+- **Latest**: `v0.17.0` (2026-12-29)
+- **Last commit**: 2026-12-29
 - **Assets in release**: 14
 
 ## Popularity
@@ -41,37 +42,37 @@ Total: **12,697** lines of code across **56** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 71 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 223
+- **Releases**: 26 · **Merged PRs**: 71 · **Open PRs**: 0 · **Closed issues**: 53 · **Open issues**: 0 · **Commits**: 230
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 12 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 5 | 25 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 6 | 34 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 18 | 57 | 0 | 5 | 0 | 0 |
-| 360d | 2026-01-03 | 25 | 71 | 0 | 53 | 0 | 0 |
-| last720d | 2025-01-08 | 25 | 71 | 0 | 53 | 0 | 223 |
+| 30d | 2026-11-30 | 2 | 12 | 0 | 0 | 0 | 20 |
+| last60d | 2026-10-31 | 6 | 25 | 0 | 0 | 0 | 41 |
+| 90d | 2026-10-01 | 7 | 34 | 0 | 0 | 0 | 57 |
+| last180d | 2026-07-03 | 18 | 57 | 0 | 5 | 0 | 117 |
+| 360d | 2026-01-04 | 26 | 71 | 0 | 53 | 0 | 189 |
+| last720d | 2025-01-09 | 26 | 71 | 0 | 53 | 0 | 230 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [dist-manifest.json](https://github.com/r14dd/patent/releases/download/v0.16.0/dist-manifest.json) | 23.9 KiB | `other` |
-| [patent-aarch64-apple-darwin.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz) | 8.8 MiB | `native/darwin/arm64` |
-| [patent-aarch64-apple-darwin.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/arm64` |
-| [patent-aarch64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-unknown-linux-gnu.tar.xz) | 11.0 MiB | `native/linux/arm64/glibc` |
-| [patent-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-aarch64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/arm64/glibc` |
-| [patent-installer.sh](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-installer.sh) | 51.6 KiB | `other` |
-| [patent-x86_64-pc-windows-msvc.zip](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-pc-windows-msvc.zip) | 13.2 MiB | `native/win/x64` |
-| [patent-x86_64-pc-windows-msvc.zip.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/x64` |
-| [patent-x86_64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz) | 10.8 MiB | `native/linux/x64/glibc` |
-| [patent-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/patent-x86_64-unknown-linux-gnu.tar.xz.sha256) | 106 B | `native/linux/x64/glibc` |
-| [patent.rb](https://github.com/r14dd/patent/releases/download/v0.16.0/patent.rb) | 2.0 KiB | `other` |
-| [sha256.sum](https://github.com/r14dd/patent/releases/download/v0.16.0/sha256.sum) | 493 B | `other` |
-| [source.tar.gz](https://github.com/r14dd/patent/releases/download/v0.16.0/source.tar.gz) | 1.7 MiB | `native/unknown` |
-| [source.tar.gz.sha256](https://github.com/r14dd/patent/releases/download/v0.16.0/source.tar.gz.sha256) | 81 B | `other` |
+| [dist-manifest.json](https://github.com/r14dd/patent/releases/download/v0.17.0/dist-manifest.json) | 24.4 KiB | `other` |
+| [patent-aarch64-apple-darwin.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-apple-darwin.tar.xz) | 8.8 MiB | `native/darwin/arm64` |
+| [patent-aarch64-apple-darwin.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-apple-darwin.tar.xz.sha256) | 102 B | `native/darwin/arm64` |
+| [patent-aarch64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-unknown-linux-gnu.tar.xz) | 10.9 MiB | `native/linux/arm64/glibc` |
+| [patent-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-aarch64-unknown-linux-gnu.tar.xz.sha256) | 107 B | `native/linux/arm64/glibc` |
+| [patent-installer.sh](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-installer.sh) | 51.6 KiB | `other` |
+| [patent-x86_64-pc-windows-msvc.zip](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-pc-windows-msvc.zip) | 13.3 MiB | `native/win/x64` |
+| [patent-x86_64-pc-windows-msvc.zip.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-pc-windows-msvc.zip.sha256) | 101 B | `native/win/x64` |
+| [patent-x86_64-unknown-linux-gnu.tar.xz](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-unknown-linux-gnu.tar.xz) | 10.7 MiB | `native/linux/x64/glibc` |
+| [patent-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/patent-x86_64-unknown-linux-gnu.tar.xz.sha256) | 106 B | `native/linux/x64/glibc` |
+| [patent.rb](https://github.com/r14dd/patent/releases/download/v0.17.0/patent.rb) | 2.0 KiB | `other` |
+| [sha256.sum](https://github.com/r14dd/patent/releases/download/v0.17.0/sha256.sum) | 493 B | `other` |
+| [source.tar.gz](https://github.com/r14dd/patent/releases/download/v0.17.0/source.tar.gz) | 1.2 MiB | `native/unknown` |
+| [source.tar.gz.sha256](https://github.com/r14dd/patent/releases/download/v0.17.0/source.tar.gz.sha256) | 81 B | `other` |
 
 ## Improve this data
 
@@ -82,4 +83,4 @@ Install metadata for patent lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:17:15Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:31:44Z._
